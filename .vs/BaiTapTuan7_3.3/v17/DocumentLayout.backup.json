@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\VKU\\Nam4\\Ki1\\laptrinhgame\\baitap\\tuan7\\BaiTapTuan7_3.3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0C25CA0-68AA-3EDC-B92E-532E8F64A6AE}|Assembly-CSharp.csproj|F:\\VKU\\Nam4\\Ki1\\laptrinhgame\\baitap\\tuan7\\BaiTapTuan7_3.3\\assets\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0C25CA0-68AA-3EDC-B92E-532E8F64A6AE}|Assembly-CSharp.csproj|solutionrelative:assets\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0C25CA0-68AA-3EDC-B92E-532E8F64A6AE}|Assembly-CSharp.csproj|f:\\vku\\nam4\\ki1\\laptrinhgame\\baitap\\tuan7\\baitaptuan7_3.3\\assets\\entergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0C25CA0-68AA-3EDC-B92E-532E8F64A6AE}|Assembly-CSharp.csproj|solutionrelative:assets\\entergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0C25CA0-68AA-3EDC-B92E-532E8F64A6AE}|Assembly-CSharp.csproj|f:\\vku\\nam4\\ki1\\laptrinhgame\\baitap\\tuan7\\baitaptuan7_3.3\\assets\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0C25CA0-68AA-3EDC-B92E-532E8F64A6AE}|Assembly-CSharp.csproj|solutionrelative:assets\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnterGame.cs",
+              "DocumentMoniker": "F:\\VKU\\Nam4\\Ki1\\laptrinhgame\\baitap\\tuan7\\BaiTapTuan7_3.3\\Assets\\EnterGame.cs",
+              "RelativeDocumentMoniker": "Assets\\EnterGame.cs",
+              "ToolTip": "F:\\VKU\\Nam4\\Ki1\\laptrinhgame\\baitap\\tuan7\\BaiTapTuan7_3.3\\Assets\\EnterGame.cs",
+              "RelativeToolTip": "Assets\\EnterGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:32:29.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player.cs",
+              "DocumentMoniker": "F:\\VKU\\Nam4\\Ki1\\laptrinhgame\\baitap\\tuan7\\BaiTapTuan7_3.3\\Assets\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Player.cs",
+              "ToolTip": "F:\\VKU\\Nam4\\Ki1\\laptrinhgame\\baitap\\tuan7\\BaiTapTuan7_3.3\\Assets\\Player.cs",
+              "RelativeToolTip": "Assets\\Player.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwA8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:29:59.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuManager.cs",
+              "DocumentMoniker": "F:\\VKU\\Nam4\\Ki1\\laptrinhgame\\baitap\\tuan7\\BaiTapTuan7_3.3\\Assets\\MenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\MenuManager.cs",
+              "ToolTip": "F:\\VKU\\Nam4\\Ki1\\laptrinhgame\\baitap\\tuan7\\BaiTapTuan7_3.3\\Assets\\MenuManager.cs",
+              "RelativeToolTip": "Assets\\MenuManager.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:17:23.246Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
